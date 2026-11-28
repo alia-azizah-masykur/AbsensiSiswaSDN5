@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AbsensiSiswaSDN5">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".activities.RekapAbsensiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.DataSiswaGuruActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.InputAbsensiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RiwayatAbsensiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.KelolaWaliKelasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.FormTahunAjaranActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.KelolaTahunAjaranActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.FormKelasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.KelolaKelasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.FormSiswaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.KelolaSiswaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.FormGuruActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.KelolaGuruActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.DashboardAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.DashboardGuruActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="stateHidden|adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna Utama -->
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#16304E</color>
+
+    <!-- Aksen -->
+    <color name="gold">#D4AF37</color>
+
+    <!-- Background -->
+    <color name="background">#F5F7FA</color>
+
+    <!-- Card -->
+    <color name="card">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text">#212121</color>
+    <color name="hint">#757575</color>
+
+    <color name="white">#FFFFFF</color>
+
+</resources>

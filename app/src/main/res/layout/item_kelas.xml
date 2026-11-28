@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="82dp"
+    android:layout_marginBottom="10dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#EEF1F5"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="10dp">
+
+        <!-- ================= ICON KELAS ================= -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardIconKelas"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            app:cardBackgroundColor="#E8F1FF"
+            app:cardCornerRadius="30dp"
+            app:cardElevation="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="5dp"
+                android:src="@drawable/ic_class"
+                android:scaleType="centerInside"
+                android:contentDescription="Icon kelas" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- ================= DATA KELAS ================= -->
+
+        <LinearLayout
+            android:id="@+id/layoutDataKelas"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:orientation="vertical"
+            app:layout_constraintStart_toEndOf="@id/cardIconKelas"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- Nama Kelas -->
+
+            <TextView
+                android:id="@+id/tvNamaKelas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#172B4D"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Kelas 1" />
+
+            <!-- Wali Kelas -->
+
+            <TextView
+                android:id="@+id/tvWaliKelas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="#68758A"
+                android:textSize="10sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="Wali Kelas: Budi Santoso" />
+
+            <!-- Tahun Ajaran -->
+
+            <TextView
+                android:id="@+id/tvTahunAjaran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#68758A"
+                android:textSize="10sp"
+                android:maxLines="1"
+                tools:text="Tahun Ajaran: 2026/2027" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

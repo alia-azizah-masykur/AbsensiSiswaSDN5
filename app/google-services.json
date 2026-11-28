@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176972159076",
+    "project_id": "absensisiswasdn5",
+    "storage_bucket": "absensisiswasdn5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176972159076:android:22cf307eeaf60834876771",
+        "android_client_info": {
+          "package_name": "com.alia.absensisiswasdn5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEFd9yatHWn0aTKarevLC2E8upyWxZFWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
